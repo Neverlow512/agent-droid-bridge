@@ -1,6 +1,6 @@
 -r requirements.txt
 ruff
-pytest>=9.0.3
+pytest>=9.1.0
 pytest-asyncio
 build
 twine
